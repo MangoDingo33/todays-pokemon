@@ -1,28 +1,28 @@
 
-⏳ 업데이트 시간: 2026-12-19 21:09:04 (KST) ⏳
+⏳ 업데이트 시간: 2026-12-20 01:57:03 (KST) ⏳
 
 🤖 자동 업데이트 봇에 의해 관리됩니다! 🤖
 
 ---
 
-# 빈나두 (ID: 938)
-**영어 이름:** Tadbulb
+# 절벼게 (ID: 950)
+**영어 이름:** Klawf
 
-**타입:** 전기
+**타입:** 바위
 
-**키:** 0.3 m
+**키:** 1.3 m
 
-**몸무게:** 0.4 kg
+**몸무게:** 79.0 kg
 
-**특성:** 마이페이스, 정전기, 습기
+**특성:** 분노의껍질, 조가비갑옷, 재생력
 
 ## 공식 일러스트
-![](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png)
+![](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/950.png)
 | 기본 | 이로치 |
 |:----:|:------:|
-| <img src="http://play.pokemonshowdown.com/sprites/ani/tadbulb.gif" width="200"> | <img src="http://play.pokemonshowdown.com/sprites/ani-shiny/tadbulb.gif" width="200"> |
+| <img src="http://play.pokemonshowdown.com/sprites/ani/klawf.gif" width="200"> | <img src="http://play.pokemonshowdown.com/sprites/ani-shiny/klawf.gif" width="200"> |
 
-**울음소리:**<br><audio controls src="https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/938.ogg"></audio><br> [링크(다운로드 될 수도)](https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/938.ogg)
+**울음소리:**<br><audio controls src="https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/950.ogg"></audio><br> [링크(다운로드 될 수도)](https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/950.ogg)
 
 
 ---
